@@ -1,0 +1,13 @@
+{
+	"info": {
+		"id": "vi.zettruyen",
+		"name": "ZetTruyen",
+		"version": 7,
+		"url": "https://www.zettruyen.homes",
+		"contentRating": 1,
+		"languages": [
+			"vi"
+		],
+		"minAppVersion": "0.7.1"
+	}
+}
